@@ -4,22 +4,17 @@
 
 int main()
 {
-    char str1[100], str2[100];
+    char s1[10] = "madam";
+    char s2[10];
 
-    printf("Enter first string: ");
-    scanf("%s", str1);
+    strcpy(s2, s1);
+    strrev(s2);
 
-    printf("Enter second string: ");
-    scanf("%s", str2);
-
-    if(strcmp(str1, str2) == 0)
-    {
-        printf("Strings are equal");
-    }
+    if (strcmp(s1, s2) == 0)
+        printf("%s is palindrome", s1);
     else
-    {
-        printf("Strings are not equal");
-    }
+        printf("%s is not palindrome", s1);
 
     return 0;
 }
+

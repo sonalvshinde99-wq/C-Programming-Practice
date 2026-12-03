@@ -4,15 +4,13 @@
 
 int main()
 {
-    char str[100];
-    int length;
+    char str[50];
 
     printf("Enter a string: ");
     scanf("%s", str);
 
-    length = strlen(str);
-
-    printf("Length of string = %d", length);
+    printf("Length of string = %lu", strlen(str));
 
     return 0;
 }
+
